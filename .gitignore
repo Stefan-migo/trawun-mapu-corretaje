@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.sites-git/
+**/tmp/
+*.tar.gz
+*.zip
+__pycache__/
+guia-preview.png
+.DS_Store
+Thumbs.db

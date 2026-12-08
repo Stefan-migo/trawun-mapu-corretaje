@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administrador · Trawun Mapu Corretaje</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="admin.css">
+  <script src="../cms-store.js" defer></script>
+  <script src="admin.js" defer></script>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="icon" href="../favicon.ico" sizes="any"><link rel="apple-touch-icon" href="../apple-touch-icon.png"></head>
+<body>
+  <header class="header"><div class="wrap header-row">
+    <a href="../"><img class="logo" src="../trawun-mapu-logo.svg" width="560" height="140" alt="Trawun Mapu Corretaje"></a>
+    <a href="../" target="_blank" rel="noopener">Ver sitio ↗</a>
+  </div></header>
+  <main class="wrap cms">
+    <p class="preview-note">Demostración privada. Los cambios y archivos se guardan en este navegador.</p>
+    <h1>Administrador</h1>
+    <nav class="admin-nav" aria-label="Administrador">
+      <a href="#terrenos">Terrenos</a><a href="#landing">Landing</a>
+    </nav>
+    <p id="notice" role="status"></p>
+    <section id="inventory" aria-labelledby="inventory-title">
+      <div class="admin-heading">
+        <h2 id="inventory-title">Terrenos</h2>
+        <button type="button" class="button" id="new">Nuevo terreno</button>
+      </div>
+      <div id="records"></div>
+      <form id="property" hidden>
+        <h2 id="editor-title">Nuevo terreno</h2>
+        <div class="fields" id="property-fields"></div>
+        <fieldset><legend>Fotografías</legend>
+          <label>Agregar fotos <input id="gallery" type="file" accept="image/jpeg,image/png,image/webp" multiple></label>
+          <p>La primera imagen se usa como portada. Ordená la galería con las flechas.</p>
+          <div id="gallery-items"></div>
+        </fieldset>
+        <fieldset><legend>Plano y vista aérea</legend><div class="fields" id="property-media"></div></fieldset>
+        <div class="actions">
+          <button name="intent" value="draft" type="submit">Guardar borrador</button>
+          <button name="intent" value="publish" class="button" type="submit">Publicar ficha</button>
+          <button id="cancel" type="button">Cerrar editor</button>
+        </div>
+      </form>
+    </section>
+    <section id="page-editor" aria-labelledby="landing-title" hidden>
+      <h2 id="landing-title">Landing</h2>
+      <form id="landing-form">
+        <div class="fields" id="landing-fields"></div>
+        <div class="fields" id="landing-media"></div>
+        <label class="check"><input name="hideSamples" type="checkbox"> Ocultar terrenos de muestra</label>
+        <button class="button" type="submit">Guardar cambios</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

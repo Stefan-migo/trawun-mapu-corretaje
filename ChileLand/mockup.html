@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChileLand · Mockup</title>
+  <style>
+    :root {
+      --paper: #f0eae0;
+      --cream: #fffbf3;
+      --ink: #2b2925;
+      --sand: #dbab78;
+      --rust: #a36345;
+      --rule: #cbc0b2;
+      color-scheme: light;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.55 "Segoe UI", sans-serif; }
+    [hidden] { display: none !important; }
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--rust); outline-offset: 5px; }
+    button, .button { font: inherit; }
+    .shell { width: min(1360px, 92%); margin-inline: auto; }
+    header, footer { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+    header { min-height: 83px; border-bottom: 1px solid var(--rule); }
+    .brand { display: flex; align-items: center; text-decoration: none; }
+    .brand svg { width: 158px; height: auto; display: block; }
+    nav { display: flex; align-items: center; gap: clamp(.8rem, 3vw, 2.75rem); }
+    nav a { text-underline-offset: 4px; font-size: .9rem; }
+    .language { border: 1px solid var(--rule); background: transparent; color: inherit; padding: .35rem .7rem; cursor: pointer; }
+    .notice { text-align: right; font-size: .8rem; margin-block: 1rem; }
+    .hero { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--rule); }
+    .hero-copy { padding: clamp(1.5rem, 5vw, 5rem); background: var(--cream); display: grid; justify-items: start; align-content: center; }
+    .kicker { text-transform: uppercase; letter-spacing: .13em; font-weight: 650; font-size: .75rem; }
+    h1, h2 { font-family: Cambria, Georgia, serif; font-weight: 400; line-height: 1.02; letter-spacing: -.048em; margin: 0; text-wrap: balance; }
+    h1 { font-size: clamp(2.9rem, 6.45vw, 6.7rem); }
+    h2 { font-size: clamp(2.1rem, 4.1vw, 4.2rem); }
+    h3 { line-height: 1.2; margin: 0; font-size: 1.35rem; }
+    .lede { max-width: 39ch; margin: 1.35rem 0; }
+    .button { display: inline-flex; gap: 1rem; align-items: center; padding: .8rem 1.15rem; background: var(--ink); color: var(--cream); text-decoration: none; border: 1px solid var(--ink); }
+    .button:hover { background: #493b31; }
+    figure { margin: 0; position: relative; }
+    .art { width: 100%; height: 100%; display: block; min-height: 210px; }
+    .hero figure { min-height: 490px; }
+    figcaption { position: absolute; right: .8rem; bottom: .8rem; background: var(--cream); padding: .2rem .5rem; font-size: .72rem; }
+    section + section, #properties, #contact { margin-top: clamp(3.5rem, 7vw, 7rem); }
+    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1.3rem; }
+    .card { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--rule); background: var(--cream); }
+    .card figure { min-height: 270px; }
+    .card-copy { padding: clamp(1.3rem, 4vw, 3rem); align-self: center; }
+    .card-copy a, .back { text-underline-offset: .3em; font-weight: 650; }
+    .contact { padding-block: 2rem; border-top: 1px solid var(--rule); display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .contact p { margin: 0; max-width: 49ch; }
+    footer { border-top: 1px solid var(--rule); padding-block: 1rem; margin-top: 3rem; font-size: .8rem; }
+    .back { display: inline-block; margin-bottom: 1rem; }
+    .detail { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(1rem, 4vw, 4rem); }
+    .detail figure { min-height: 350px; }
+    .detail h1 { font-size: clamp(2.8rem, 5vw, 5rem); }
+    .price { font-size: 1.55rem; margin-block: .8rem; }
+    dl { margin: 1.3rem 0; }
+    dl div { border-top: 1px solid var(--rule); padding: .55rem 0; display: grid; grid-template-columns: 1fr 1.3fr; gap: .5rem; }
+    dd { margin: 0; }
+    @media (max-width: 760px) {
+      .hero, .card, .contact, .detail { grid-template-columns: 1fr; }
+      .hero figure { min-height: 260px; }
+      .detail figure { min-height: 250px; }
+      nav { gap: .75rem; }
+      nav a { font-size: .8rem; }
+      .brand svg { width: 122px; }
+      .section-head { align-items: start; flex-direction: column; }
+    }
+    @media (max-width: 390px) { nav a[href="#contact"] { display: none; } }
+  </style>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+    <symbol id="brand" viewBox="0 0 390 75">
+      <path d="M10 15h51v46H10zM10 43l51-17M36 34v27" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+      <text x="89" y="55" font-size="65" fill="currentColor" font-family="Segoe UI, Arial, sans-serif" font-weight="800" letter-spacing="-3">ChileLand</text>
+    </symbol>
+    <symbol id="landscape" viewBox="0 0 720 520" preserveAspectRatio="xMidYMid slice">
+      <rect width="720" height="520" fill="#e2bd90"/>
+      <path d="M0 181 117 141l97 40 139-86 173 99 83-46 111 45v327H0Z" fill="#b47f60"/>
+      <path d="M0 225 137 186l126 29 104-60 167 65 186-27v327H0Z" fill="#765542"/>
+      <path d="M0 294 232 226l136 50 352-59v303H0Z" fill="#a36345"/>
+      <path d="M0 376 296 253l424 107v160H0Z" fill="#dbab78"/>
+      <path d="M0 445 535 307l185 53v160H0Z" fill="#c18d5d"/>
+      <path d="M0 376 296 253l424 107M0 445l535-138M187 520l371-207M400 520l235-185M206 291l241 83M82 343l226 57" fill="none" stroke="#fffbf3" stroke-opacity=".75" stroke-width="2"/>
+      <path d="M225 450c108-50 172-60 282-64s179 11 219 32M211 469c109-49 180-58 291-62s180 13 224 33M197 489c109-49 184-58 297-63s184 13 230 33" fill="none" stroke="#765542" stroke-opacity=".45"/>
+    </symbol>
+    <symbol id="plot" viewBox="0 0 720 520" preserveAspectRatio="xMidYMid slice">
+      <rect width="720" height="520" fill="#dbab78"/>
+      <path d="M0 350 720 151v369H0Z" fill="#a36345"/>
+      <path d="M235 286l231-64v298H235Z" fill="#f0eae0"/>
+      <path d="M0 350 720 151M235 286v234M466 222v298" fill="none" stroke="#2b2925" stroke-width="4"/>
+      <path d="M0 401 720 202" stroke="#fffbf3" stroke-width="2" stroke-dasharray="9 9"/>
+    </symbol>
+  </svg>
+  <div class="shell">
+    <header>
+      <a class="brand" href="#home" aria-label="ChileLand"><svg viewBox="0 0 390 75" aria-hidden="true"><use href="#brand"/></svg></a>
+      <nav>
+        <a href="#properties" data-en="Properties">Propiedades</a>
+        <a href="#contact" data-en="Contact">Contacto</a>
+        <button type="button" class="language" id="language" lang="en" aria-label="Switch to English">EN</button>
+      </nav>
+    </header>
+    <p class="notice" data-en="Design mockup · sample property and data">Mockup de diseño · propiedad y datos de ejemplo</p>
+    <main>
+      <div id="home">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="kicker" data-en="ChileLand · Real estate brokerage">ChileLand · Corretaje de propiedades</p>
+            <h1 id="hero-title" data-en="Land in Southern Chile">Terrenos en el sur de Chile</h1>
+            <p class="lede" data-en="Explore land in La Araucanía and across southern Chile. Get guidance from your first search through closing.">Explorá terrenos en La Araucanía y otras zonas del sur. Te acompañamos desde la búsqueda hasta la compraventa.</p>
+            <a class="button" href="#properties"><span data-en="View properties">Ver propiedades</span><span aria-hidden="true">↘</span></a>
+          </div>
+          <figure>
+            <svg class="art" viewBox="0 0 720 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#landscape"/></svg>
+            <figcaption data-en="Landscape placeholder">Ilustración de referencia</figcaption>
+          </figure>
+        </section>
+        <section id="properties" aria-labelledby="properties-title">
+          <div class="section-head">
+            <h2 id="properties-title" data-en="Explore properties">Explorá las propiedades</h2>
+            <span data-en="Sample listing">Ficha de ejemplo</span>
+          </div>
+          <article class="card">
+            <figure>
+              <svg class="art" viewBox="0 0 720 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#plot"/></svg>
+              <figcaption data-en="Plot illustration">Ilustración de terreno</figcaption>
+            </figure>
+            <div class="card-copy">
+              <p class="kicker" data-en="Villarrica, La Araucanía">Villarrica, La Araucanía</p>
+              <h3 data-en="Plot near Villarrica">Parcela cerca de Villarrica</h3>
+              <p data-en="5,000 m² · CLP 48,000,000">5.000 m² · $48.000.000 CLP</p>
+              <a href="#property" data-en="View sample listing →">Ver ficha de ejemplo →</a>
+            </div>
+          </article>
+        </section>
+        <section class="contact" id="contact">
+          <h2 data-en="Support with your purchase">Acompañamiento en la compra</h2>
+          <p data-en="We can help you assess the property, arrange an in-person or virtual visit, review the paperwork and move forward with the purchase. Contact details will appear here.">Podemos ayudarte a evaluar el terreno, coordinar una visita presencial o virtual, revisar los antecedentes y avanzar en la compraventa. Acá irán los datos de contacto de la corredora.</p>
+        </section>
+      </div>
+      <article id="property" hidden>
+        <a class="back" href="#properties" data-en="← Back to properties">← Volver a propiedades</a>
+        <div class="detail">
+          <figure>
+            <svg class="art" viewBox="0 0 720 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#plot"/></svg>
+            <figcaption data-en="Plot illustration · photo gallery placeholder">Ilustración de terreno · espacio para fotos</figcaption>
+          </figure>
+          <div>
+            <p class="kicker" data-en="Sample listing · Villarrica, La Araucanía">Ficha de ejemplo · Villarrica, La Araucanía</p>
+            <h1 data-en="Plot near Villarrica">Parcela cerca de Villarrica</h1>
+            <p class="price" data-en="CLP 48,000,000">$48.000.000 CLP</p>
+            <p data-en="A half-hectare plot with open ground and native vegetation along one boundary. Gravel road access.">Parcela de media hectárea con un sector despejado y vegetación nativa en uno de sus deslindes. Acceso por camino de ripio.</p>
+            <dl>
+              <div><dt data-en="Area">Superficie</dt><dd data-en="5,000 m² · 0.5 ha">5.000 m² · 0,5 ha</dd></div>
+              <div><dt data-en="Access">Acceso</dt><dd data-en="Gravel road">Camino de ripio</dd></div>
+              <div><dt data-en="Utilities">Servicios</dt><dd data-en="To be confirmed">Por confirmar</dd></div>
+              <div><dt data-en="Location">Ubicación</dt><dd data-en="Villarrica area">Sector de Villarrica</dd></div>
+            </dl>
+            <a class="button" href="#contact" data-en="View contact section">Ver sección de contacto</a>
+          </div>
+        </div>
+      </article>
+    </main>
+    <footer><span>ChileLand</span><span data-en="Brand and website mockup">Mockup de marca y sitio web</span></footer>
+  </div>
+  <script>
+    const language = document.getElementById('language');
+    const copy = [...document.querySelectorAll('[data-en]')].map(element => ({
+      element, es: element.textContent, en: element.dataset.en
+    }));
+    language.addEventListener('click', () => {
+      const english = document.documentElement.lang === 'es';
+      document.documentElement.lang = english ? 'en' : 'es';
+      language.lang = english ? 'es' : 'en';
+      language.textContent = english ? 'ES' : 'EN';
+      language.setAttribute('aria-label', english ? 'Cambiar a español' : 'Switch to English');
+      for (const item of copy) item.element.textContent = english ? item.en : item.es;
+    });
+    function showView() {
+      const detail = location.hash === '#property';
+      document.getElementById('home').hidden = detail;
+      document.getElementById('property').hidden = !detail;
+      if (detail) window.scrollTo(0, 0);
+      else document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    }
+    window.addEventListener('hashchange', showView);
+    showView();
+  </script>
+</body>
+</html>

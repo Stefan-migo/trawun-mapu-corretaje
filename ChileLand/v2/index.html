@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChileLand · Terrenos en el sur de Chile</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-en="Skip to content">Saltar al contenido</a>
+  <header class="header">
+    <div class="wrap header-row">
+      <a href="#inicio" aria-label="ChileLand"><img class="logo" src="../03-parcela-logo.svg" alt="ChileLand" width="480" height="124"></a>
+      <nav aria-label="Principal" data-en-label="Main navigation">
+        <a href="#terrenos" data-en="Properties">Terrenos</a>
+        <a class="process-link" href="#como-comprar" data-en="How to buy">Cómo comprar</a>
+        <a href="#contacto" data-en="Contact">Contacto</a>
+      </nav>
+      <div class="languages" aria-label="Idioma" data-en-label="Language">
+        <button type="button" lang="es" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" lang="en" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div id="landing">
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <img class="hero-image" src="panorama.jpg" alt="" width="1536" height="553" fetchpriority="high">
+        <div class="wrap hero-content">
+          <p class="eyebrow" data-en="La Araucanía and southern Chile">La Araucanía y el sur de Chile</p>
+          <h1 id="hero-title" data-en="Land in Southern Chile">Terrenos en el sur de Chile</h1>
+          <p class="hero-lede" data-en="Find a plot or rural property with local guidance from the first visit through closing.">Encuentra una parcela o un campo con asesoría local desde la primera visita hasta la compraventa.</p>
+          <form id="search" class="search" aria-label="Buscar terrenos" data-en-label="Search properties">
+            <label><span data-en="Region">Región</span>
+              <select name="region">
+                <option value="" data-en="All regions">Todas las regiones</option>
+                <option value="araucania">La Araucanía</option>
+                <option value="rios">Los Ríos</option>
+                <option value="lagos">Los Lagos</option>
+              </select>
+            </label>
+            <label><span data-en="Lot size">Superficie</span>
+              <select name="area">
+                <option value="" data-en="Any size">Cualquier superficie</option>
+                <option value="small" data-en="Under 1 ha">Menos de 1 ha</option>
+                <option value="medium" data-en="1 to 5 ha">1 a 5 ha</option>
+                <option value="large" data-en="Over 5 ha">Más de 5 ha</option>
+              </select>
+            </label>
+            <label><span data-en="Budget (CLP)">Presupuesto (CLP)</span>
+              <select name="budget">
+                <option value="" data-en="Any budget">Cualquier presupuesto</option>
+                <option value="50000000" data-en="Up to $50 million">Hasta $50 millones</option>
+                <option value="100000000" data-en="Up to $100 million">Hasta $100 millones</option>
+                <option value="200000000" data-en="Up to $200 million">Hasta $200 millones</option>
+              </select>
+            </label>
+            <button class="button" type="submit">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 5 5"/></svg>
+              <span data-en="Find land">Buscar terrenos</span>
+            </button>
+          </form>
+        </div>
+        <span class="hero-credit" data-en="Illustrative image">Imagen referencial</span>
+      </section>
+
+      <section class="wrap catalogue" id="terrenos" aria-labelledby="catalogue-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-en="ChileLand portfolio">Cartera ChileLand</p>
+            <h2 id="catalogue-title" tabindex="-1" data-en="Land for sale">Terrenos en venta</h2>
+          </div>
+          <label class="sort"><span data-en="Sort by">Ordenar por</span>
+            <select id="sort">
+              <option value="featured" data-en="Featured">Destacados</option>
+              <option value="asc" data-en="Lowest price">Menor precio</option>
+              <option value="desc" data-en="Highest price">Mayor precio</option>
+              <option value="area" data-en="Largest lot">Mayor superficie</option>
+            </select>
+          </label>
+        </div>
+        <div class="catalogue-meta">
+          <p id="result-count" aria-live="polite"></p>
+          <button class="text-button" id="reset" type="button" hidden data-en="Clear filters">Limpiar filtros</button>
+        </div>
+        <div class="grid" id="results"></div>
+        <p class="empty" id="empty" hidden data-en="No sample properties match these filters. Try another region, size or budget.">Ninguna propiedad de ejemplo coincide con estos filtros. Prueba con otra región, superficie o presupuesto.</p>
+      </section>
+
+      <section class="process" id="como-comprar" aria-labelledby="process-title">
+        <div class="wrap process-layout">
+          <div>
+            <h2 id="process-title" data-en="Buying land, step by step">Comprar un terreno, paso a paso</h2>
+            <p data-en="We guide you through the process, whether you are in Chile or abroad.">Te acompañamos en el proceso, estés en Chile o en el extranjero.</p>
+          </div>
+          <ol>
+            <li><h3 data-en="Tell us what you are looking for">Cuéntanos qué buscas</h3><p data-en="We help you narrow down areas and properties based on your plans and budget.">Te ayudamos a elegir zonas y terrenos según tus planes y presupuesto.</p></li>
+            <li><h3 data-en="Get to know the property">Conoce el terreno</h3><p data-en="Arrange an in-person or virtual visit to see the property and its surroundings.">Coordinamos una visita presencial o virtual para que conozcas el terreno y su entorno.</p></li>
+            <li><h3 data-en="Move forward with the purchase">Avanza con la compra</h3><p data-en="We help organize the paperwork for review and guide you through closing.">Facilitamos la revisión de antecedentes y te acompañamos en la compraventa.</p></li>
+          </ol>
+        </div>
+      </section>
+    </div>
+    <article id="listing" class="wrap listing" hidden></article>
+    <section class="wrap contact" id="contacto" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow" data-en="Contact">Contacto</p>
+        <h2 id="contact-title" data-en="Talk to ChileLand">Conversemos</h2>
+      </div>
+      <div>
+        <p id="contact-topic"></p>
+        <p data-en="This is a local preview. The brokerage’s contact details will appear here.">Esta es una vista previa local. Aquí irán los datos de contacto de la corredora.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <a href="#inicio" aria-label="ChileLand"><img class="logo" src="../03-parcela-logo.svg" alt="ChileLand" width="480" height="124"></a>
+    <small data-en="Design prototype · Illustrative images and fictional properties">Prototipo de diseño · Imágenes referenciales y propiedades ficticias</small>
+  </footer>
+  <template id="card-template">
+    <article class="card">
+      <a class="card-link">
+        <div class="card-media"><img alt="" width="512" height="466" loading="lazy"></div>
+        <div class="card-copy">
+          <p class="card-place"></p>
+          <h3></h3>
+          <div class="card-data"><span class="card-size"></span><strong class="card-price"></strong></div>
+          <span class="card-more"></span>
+        </div>
+      </a>
+    </article>
+  </template>
+  <template id="listing-template">
+    <a class="back" href="#terrenos"></a>
+    <div class="listing-layout">
+      <div>
+        <figure class="listing-photo">
+          <img data-view="photo" alt="" width="512" height="466">
+          <svg class="site-plan" data-view="plan" viewBox="0 0 600 500" role="img" hidden>
+            <rect width="600" height="500" fill="#e1c9ad"/>
+            <path d="M0 148 600 55M0 171 600 78M0 370l600 82M222 0l27 500M460 0l20 500" fill="none" stroke="#a36345" stroke-opacity=".56" stroke-width="2"/>
+            <polygon class="parcel-boundary" fill="#fffbf3" fill-opacity=".72" stroke="#2b2925" stroke-width="4"/>
+            <path d="M0 161 600 66" fill="none" stroke="#2b2925" stroke-width="2" stroke-dasharray="8 7"/>
+          </svg>
+          <svg class="site-plan" data-view="satellite" viewBox="0 0 600 500" role="img" hidden>
+            <image href="vista-aerea.jpg" width="600" height="500" preserveAspectRatio="xMidYMid slice"/>
+            <g fill="none" stroke-linejoin="round">
+              <polygon class="parcel-boundary" stroke="#2b2925" stroke-width="7"/>
+              <polygon class="parcel-boundary" fill="#dbab78" fill-opacity=".22" stroke="#ffda9d" stroke-width="3"/>
+            </g>
+          </svg>
+          <figcaption></figcaption>
+        </figure>
+        <div class="media-controls">
+          <button type="button" data-media="photo" aria-pressed="true"></button>
+          <button type="button" data-media="plan" aria-pressed="false"></button>
+          <button type="button" data-media="satellite" aria-pressed="false"></button>
+        </div>
+      </div>
+      <div class="listing-copy">
+        <p class="eyebrow listing-place"></p>
+        <h1 id="listing-title" tabindex="-1"></h1>
+        <p class="listing-price"></p>
+        <p class="listing-description"></p>
+        <dl class="facts"></dl>
+        <div class="listing-actions">
+          <a class="button ask" href="#contacto" data-kind="ask"></a>
+          <a class="text-button visit" href="#contacto" data-kind="visit"></a>
+        </div>
+      </div>
+    </div>
+  </template>
+</body>
+</html>
